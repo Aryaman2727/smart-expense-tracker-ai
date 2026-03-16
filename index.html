@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Smart Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Smart Expense Tracker</h1>
+
+<input type="text" id="desc" placeholder="Expense Description">
+
+<input type="number" id="amount" placeholder="Amount">
+
+<select id="category">
+<option>Food</option>
+<option>Travel</option>
+<option>Shopping</option>
+<option>Bills</option>
+<option>Other</option>
+</select>
+
+<button onclick="addExpense()">Add Expense</button>
+
+<h2>Expenses</h2>
+<ul id="expenseList"></ul>
+
+<h2>AI Insights</h2>
+<p id="insights"></p>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
